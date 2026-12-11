@@ -1,0 +1,11 @@
+{
+  "appId": "com.auraframe.aura",
+  "appName": "Aura Music",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
